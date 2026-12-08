@@ -1,0 +1,15 @@
+# Personal data never goes into git
+/vault/
+*.session
+*.session-journal
+config.json
+!config.example/config.json
+*.env
+!config.example/*.env
+.env
+netlog.tsv
+__pycache__/
+*.pyc
+.DS_Store
+# local tool state of Claude Code
+/.claude/

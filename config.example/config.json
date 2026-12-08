@@ -1,0 +1,13 @@
+{
+  "owner_name": "Alex",
+  "assistant_signature": "-- Alex's assistant",
+  "telegram": {
+    "inbox_chat_id": null,
+    "triggers": ["claude,", "claude "],
+    "skip_chats": ["Name of a chat the assistant must never open"]
+  },
+  "telegram_bot": {
+    "description": "Alex's AI assistant. You can write here directly: I answer myself and pass important things to Alex.",
+    "short_description": "Alex's AI assistant"
+  }
+}
